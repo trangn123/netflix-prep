@@ -1,0 +1,7 @@
+192.168.1.5 - - [27/Nov/2024] "GET /home.html HTTP/1.1" 200
+10.0.0.55 - - [27/Nov/2024] "POST /login.php HTTP/1.1" 200
+172.16.0.1 - - [27/Nov/2024] "POST /admin/settings HTTP/1.1" 403
+192.168.1.5 - - [27/Nov/2024] "POST /user/update HTTP/1.1" 200
+10.0.0.99 - - [27/Nov/2024] "DELETE /admin/users HTTP/1.1" 403
+8.8.8.8 - - [27/Nov/2024] "GET /admin/view HTTP/1.1" 200
+172.16.0.1 - - [27/Nov/2024] "DELETE /admin/logs HTTP/1.1" 403

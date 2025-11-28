@@ -1,1 +1,2 @@
 This is my first Linux note.
+Git is not just for saving, it is for tracking

@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_users
+    description: "Cleaned user data with active/churned logic"
+    columns:
+      - name: user_id
+        description: "Primary key for users"
+        tests:
+          - unique
+          - not_null
+
+      - name: subscription_status
+        tests:
+          - accepted_values:
+              values: ['Active', 'Churned']
